@@ -83,6 +83,7 @@ It allows additional grants on top of privapp-permissions-platform.xml
         <permission name="android.permission.READ_SEARCH_INDEXABLES" />
         <permission name="android.permission.ACCESS_CONTEXTUAL_SEARCH" />
         <permission name="android.permission.REPORT_UI_LATENCY_STATS" />
+        <permission name="android.permission.INTERNAL_SYSTEM_WINDOW"/>
         <!-- Permissions for showing personal context results in cue bar -->
         <permission name="android.permission.PERSONAL_CONTEXT_PUBLISH_HINTS"/>
         <permission name="android.permission.PERSONAL_CONTEXT_RECEIVE_INSIGHTS"/>
